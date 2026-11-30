@@ -34,7 +34,7 @@ Die Veranstaltung setzt keine Vorkenntnisse in den Digital Humanities voraus und
 - 5\. Vorlesung: [Distant Reading II: Topic Modeling](https://lehkost.github.io/slides/2026-11-09-einf-dh-topic-modeling/index.html) (09.11.2026)
 - 6\. Vorlesung: [Visual Analytics: »Beautiful Evidence«](https://lehkost.github.io/slides/2026-11-16-einf-dh-visual-analytics/index.html) (16.11.2026)
 - 7\. Vorlesung: [Netzwerkanalyse](https://lehkost.github.io/slides/2026-11-23-einf-dh-netzwerkanalyse/index.html) (23.11.2026)
-- 8\. Vorlesung: Geografische Informationssysteme (GIS) (30.11.2026)
+- 8\. Vorlesung: [Geografische Informationssysteme (GIS)](https://lehkost.github.io/slides/2026-11-30-einf-dh-gis/index.html) (30.11.2026)
 - 9\. Vorlesung: Wikipedia & Wikidata (07.12.2026)
 - 10\. Vorlesung: KI & Maschinelles Lernen (14.12.2026)
 - 11\. Vorlesung: Praxis der Geisteswissenschaften: ›Recherche‹ (GiK) – Hörsaal 2 (04.01.2027, 16:15 Uhr)
